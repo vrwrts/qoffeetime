@@ -7,7 +7,7 @@ type MainLayoutProps = PropsWithChildren<{
 
 const MainLayout = ({ children, ...props }: MainLayoutProps) => {
     const className = classNames(
-        'flex flex-col px-6 overflow-auto',
+        'flex flex-col px-6 overflow-hidden',
         props.className,
     );
 

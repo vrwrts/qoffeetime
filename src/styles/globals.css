@@ -30,4 +30,10 @@
     height: 100dvh;
     grid-template-rows: 64px 1fr minmax(64px, max-content);
     grid-template-areas: 'nav' 'main' 'footer';
+    /* index.html uses viewport-fit=cover with a translucent status bar, so
+       keep content clear of the notch/Dynamic Island and home indicator. */
+    padding-top: env(safe-area-inset-top);
+    padding-right: env(safe-area-inset-right);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
 }
