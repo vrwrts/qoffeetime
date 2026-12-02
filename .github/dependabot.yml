@@ -9,3 +9,9 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    groups:
+      # React throws at startup if react and react-dom versions differ.
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
