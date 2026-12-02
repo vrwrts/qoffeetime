@@ -81,7 +81,9 @@ const RecipePage = () => {
                 </section>
                 <section className="prose">
                     <h4>Recommended ratio: {defaultRatio}&nbsp;g/l</h4>
-                    <p>
+                    {/* The page can't scroll, so drop this on short screens
+                        (iPhone SE/8) where it would be clipped. */}
+                    <p className="[@media(max-height:700px)]:hidden">
                         Increasing the ratio will use more coffee and produce a
                         stronger cup. Your current ratio setting is {ratio}
                         &nbsp;g/l.

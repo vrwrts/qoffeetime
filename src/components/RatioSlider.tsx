@@ -1,3 +1,4 @@
+import classNames from 'clsx';
 import {
     type MouseEvent as ReactMouseEvent,
     type TouchEvent as ReactTouchEvent,
@@ -288,7 +289,9 @@ const RatioSlider = ({
 
     return (
         <svg
-            className={className}
+            // React touch listeners are passive and can't preventDefault, so
+            // touch-none is what stops a drag here from scrolling the page.
+            className={classNames('touch-none', className)}
             height={height}
             width="100%"
             viewBox={`0 0 ${width} ${height}`}
